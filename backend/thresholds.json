@@ -1,0 +1,59 @@
+{
+  "defaults": {
+    "mode": "indoor",
+    "rl_kohm": 10.0,
+    "vc_volts": 4.75,
+    "r_clean_kohm": 30.0,
+    "c_cal_db": 0.0,
+    "temp_offset_c": 0.0,
+    "hum_offset_pct": 0.0,
+    "alert_cooldown_s": 60
+  },
+  "thresholds": {
+    "indoor": {
+      "noise_good_max": 45.0,
+      "noise_mod_max": 55.0,
+      "air_score_good_min": 75,
+      "air_score_mod_min": 45,
+      "temp_good_min": 20.0,
+      "temp_good_max": 25.0,
+      "temp_mod_min": 18.0,
+      "temp_mod_max": 28.0,
+      "hum_good_min": 30.0,
+      "hum_good_max": 60.0,
+      "hum_mod_min": 20.0,
+      "hum_mod_max": 70.0,
+      "temp_hum_informational": false
+    },
+    "outdoor": {
+      "noise_good_max": 55.0,
+      "noise_mod_max": 70.0,
+      "air_score_good_min": 75,
+      "air_score_mod_min": 45,
+      "temp_good_min": null,
+      "temp_good_max": null,
+      "temp_mod_min": null,
+      "temp_mod_max": null,
+      "hum_good_min": null,
+      "hum_good_max": null,
+      "hum_mod_min": null,
+      "hum_mod_max": null,
+      "temp_hum_informational": true
+    }
+  },
+  "recommendations": {
+    "good": "Air quality and noise levels are optimal for studying.",
+    "warming_up": "Gas sensor is warming up; noise and climate monitoring are active.",
+    "error": "One or more sensors reported an error; check hardware connections.",
+    "indoor_noise_moderate": "Moderate indoor noise; consider reducing background conversation.",
+    "indoor_noise_danger": "High indoor noise detected; move to a quieter study area or lower volume.",
+    "outdoor_noise_moderate": "Moderate outdoor ambient noise detected.",
+    "outdoor_noise_danger": "High outdoor noise level; avoid prolonged exposure without protection.",
+    "air_moderate": "Air quality is moderate; open windows or improve room ventilation.",
+    "air_danger": "Poor air quality / VOC spike detected; ventilate the area immediately.",
+    "temp_moderate": "Indoor temperature is slightly outside the comfort range (20–25 °C).",
+    "temp_danger": "Indoor temperature is outside safe comfort limits; adjust HVAC or ventilation.",
+    "humidity_moderate": "Indoor humidity is slightly outside the optimal range (30–60%).",
+    "humidity_danger": "Extreme indoor humidity detected; check ventilation or dehumidification."
+  }
+}
